@@ -1,3 +1,11 @@
 # Oude adressen van de vorige WordPress-site doorsturen naar de nieuwe site
-/nl         /           301
-/nl/*       /           301
+/nl            /       301
+/nl/*          /       301
+/fr/:page      /fr/    301
+/fr/:page/     /fr/    301
+/en/:page      /en/    301
+/en/:page/     /en/    301
+/wp-admin/*    /       301
+/wp-content/*  /       301
+/product/*     https://shop.lheritage.be/  301
+/shop/*        https://shop.lheritage.be/  301

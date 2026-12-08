@@ -23,7 +23,7 @@ ROOMS = [
 T = {
 'nl': dict(
     path='/', htmllang='nl-BE',
-    title="l'Heritage · B&B en tearoom in Reninge",
+    title="B&B l'Heritage Reninge · Bed & breakfast en tearoom in de Westhoek", oglocale='nl_BE',
     desc="Bed & breakfast in de oude kapelanij van Reninge, tussen Ieper, Poperinge en Diksmuide. Vijf kamers met ontbijt met streekproducten, vanaf €80 per nacht.",
     nav=['Verblijf', 'Kamers', 'Tearoom', 'De streek', 'Contact'], navbook='Boek een kamer', menu='Hoofdmenu', langlabel='Taal',
     eyebrow='Bed &amp; breakfast in de Westhoek',
@@ -95,7 +95,7 @@ T = {
 ),
 'fr': dict(
     path='/fr/', htmllang='fr-BE',
-    title="l'Heritage · Chambres d'hôtes et salon de thé à Reninge",
+    title="B&B l'Heritage Reninge · Chambres d'hôtes et salon de thé, Westhoek", oglocale='fr_BE',
     desc="Chambres d'hôtes dans l'ancienne maison du chapelain de Reninge, entre Ypres, Poperinge et Dixmude. Cinq chambres, petit-déjeuner aux produits du terroir, à partir de 80 € la nuit.",
     nav=['Séjour', 'Chambres', 'Salon de thé', 'La région', 'Contact'], navbook='Réserver', menu='Menu principal', langlabel='Langue',
     eyebrow="Chambres d'hôtes dans le Westhoek",
@@ -167,7 +167,7 @@ T = {
 ),
 'en': dict(
     path='/en/', htmllang='en',
-    title="l'Heritage · B&B and tearoom in Reninge, Belgium",
+    title="B&B l'Heritage Reninge · Bed & breakfast and tearoom near Ypres", oglocale='en_GB',
     desc="Bed & breakfast in the old chaplain's house in Reninge, between Ypres, Poperinge and Diksmuide. Five rooms, breakfast with local produce, from €80 a night.",
     nav=['Your stay', 'Rooms', 'Tearoom', 'The area', 'Contact'], navbook='Book a room', menu='Main menu', langlabel='Language',
     eyebrow='Bed &amp; breakfast in Flanders Fields',
@@ -261,6 +261,11 @@ def page(lang):
         "priceRange": "€80 – €120",
         "address": {"@type": "PostalAddress", "streetAddress": "Dorpplaats 15", "postalCode": "8647", "addressLocality": "Reninge", "addressCountry": "BE"},
         "numberOfRooms": 5,
+        "description": t['desc'],
+        "hasMap": MAPS,
+        "availableLanguage": ["nl", "fr", "en"],
+        "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": n, "value": True} for n in ("Breakfast included", "Private bathroom", "Tearoom", "Terrace")],
+        "potentialAction": {"@type": "ReserveAction", "target": CUBILIS},
     }
     nav = ''.join(f'<a href="#{i}">{n}</a>\n      ' for i, n in zip(IDS, t['nav']))
     expect = ''.join(f'<li><b>{a}</b><span>{b}</span></li>\n          ' for a, b in t['expect'])
@@ -295,6 +300,9 @@ def page(lang):
   <meta property="og:description" content="{html.escape(t['desc'])}">
   <meta property="og:image" content="{SITE}/assets/img/og-image.jpg">
   <meta property="og:url" content="{SITE}{t['path']}">
+  <meta property="og:site_name" content="l'Heritage">
+  <meta property="og:locale" content="{t['oglocale']}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/png" sizes="32x32" href="{img('favicon-32.png')}">
   <link rel="apple-touch-icon" href="{img('apple-touch-icon.png')}">
@@ -503,6 +511,12 @@ def page(lang):
 </html>
 '''
 
+
+import datetime
+_today = datetime.date.today().isoformat()
+_alt = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{T[l]["htmllang"][:2]}" href="{SITE}{T[l]["path"]}"/>' for l in T)
+_urls = ''.join(f'  <url>\n    <loc>{SITE}{T[l]["path"]}</loc>\n    <lastmod>{_today}</lastmod>{_alt}\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>\n  </url>\n' for l in T)
+open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + _urls + '</urlset>\n')
 
 for lang, t in T.items():
     out = os.path.join(ROOT, t['path'].strip('/'), 'index.html')

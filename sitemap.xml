@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://www.lheritage.be/</loc></url>
-  <url><loc>https://www.lheritage.be/fr/</loc></url>
-  <url><loc>https://www.lheritage.be/en/</loc></url>
+  <url>
+    <loc>https://www.lheritage.be/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.lheritage.be/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.lheritage.be/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lheritage.be/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lheritage.be/"/>
+  </url>
+  <url>
+    <loc>https://www.lheritage.be/fr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.lheritage.be/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.lheritage.be/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lheritage.be/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lheritage.be/"/>
+  </url>
+  <url>
+    <loc>https://www.lheritage.be/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.lheritage.be/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.lheritage.be/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lheritage.be/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lheritage.be/"/>
+  </url>
 </urlset>
