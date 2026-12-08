@@ -176,3 +176,10 @@ footer small{display:block;margin-top:6px}
 .timeline .year{font-family:var(--display);font-size:1.4rem;font-weight:600;color:var(--ink);line-height:1.1}
 .goeste-card img{display:block;width:calc(100% + 48px);max-width:none;margin:0 -24px 16px;aspect-ratio:3/2;object-fit:cover;height:auto}
 .ice .photo img{aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;width:100%;height:auto}
+/* Goeste-kaart in Goeste-groen */
+.goeste-card{--goeste:#46553a;background:var(--goeste);border-color:var(--goeste);color:#fff}
+.goeste-card strong{color:#fff}
+.goeste-card span{color:#e3e8db}
+.goeste-card .btn{background:#fff;color:var(--goeste);border-color:#fff}
+.goeste-card .btn:hover{background:#eef1e9;color:var(--goeste)}
+.goeste-card .more{color:#fff}
