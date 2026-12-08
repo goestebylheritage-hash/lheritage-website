@@ -30,7 +30,7 @@ h3{font-size:1.4rem}
 p{margin:0}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.eyebrow{font-family:var(--display);font-size:1rem;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);font-weight:600}
+.eyebrow{font-family:var(--body);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
 .lead{font-size:1.2rem;color:var(--muted);max-width:56ch}
 .btn{display:inline-flex;align-items:center;gap:.5em;padding:.8em 1.3em;border-radius:999px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;letter-spacing:.02em}
 .btn:hover{filter:brightness(1.08)}
