@@ -166,7 +166,7 @@ footer small{display:block;margin-top:6px}
 
 
 /* l'Heritage-ijs */
-.goeste-card{margin-top:22px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:4px}
+.goeste-card{margin-top:22px;padding:0 24px 22px;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:4px}
 .goeste-card strong{font-family:var(--display);font-size:1.6rem;font-weight:600;color:var(--ink)}
 .goeste-card span{color:var(--muted)}
 .goeste-card .actions{margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
@@ -174,3 +174,5 @@ footer small{display:block;margin-top:6px}
 .timeline li{position:relative;padding:0 0 18px 22px;display:flex;flex-direction:column;gap:2px}
 .timeline li::before{content:'';position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--taupe)}
 .timeline .year{font-family:var(--display);font-size:1.4rem;font-weight:600;color:var(--ink);line-height:1.1}
+.goeste-card img{display:block;width:calc(100% + 48px);max-width:none;margin:0 -24px 16px;aspect-ratio:3/2;object-fit:cover;height:auto}
+.ice .photo img{aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;width:100%;height:auto}

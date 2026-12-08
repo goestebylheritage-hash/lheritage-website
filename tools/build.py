@@ -88,6 +88,7 @@ T = {
     ice_p="Het begon in 1996, toen mama Monique op de boerderij haar eerste ijs maakte. Vandaag draaien Gerlinde en Camille het nog altijd met de hand, met eigen recepten, verse hoevemelk van Boer Geert uit Reninge en echte Bourbon-vanille, zonder kunstmatige smaak- of bewaarstoffen.",
     ice_time=[('1996', 'Het eerste hoeve-ijs, op de boerderij'), ('2013', 'Monique en Bernard verhuizen naar Reninge; de melk komt voortaan van Boer Geert'), ('2020', "Goeste opent in Poperinge, met het ijs van l'Heritage vanaf dag één op de kaart")],
     ice_card="Restaurant, tearoom, ijsatelier en streekwinkel", ice_drive='± 15 min rijden vanaf de B&amp;B',
+    ice_alt1="IJs proeven in het atelier, in een vest met het logo van l'Heritage", ice_alt2='De gevel van Goeste op de Grote Markt in Poperinge',
     ice_btn='Ontdek Goeste', ice_more='Meer over ons ijs',
     goeste1="Zin in l'Heritage-ijs of streekproducten?",
     goeste2=f"Die vind je niet in Reninge, maar bij <a href=\"{GOESTE}\">Goeste in Poperinge</a>, op een kwartiertje rijden. <a href=\"#ijs\">Lees ons verhaal</a>.",
@@ -159,6 +160,7 @@ T = {
     ice_p="Tout a commencé en 1996, quand maman Monique a fait sa première glace à la ferme. Aujourd'hui, Gerlinde et Camille la préparent toujours à la main, avec nos propres recettes, du lait de ferme frais de Boer Geert à Reninge et de la vraie vanille Bourbon, sans arômes ni conservateurs artificiels.",
     ice_time=[('1996', 'La première glace fermière, à la ferme'), ('2013', 'Monique et Bernard s\'installent à Reninge ; le lait vient désormais de Boer Geert'), ('2020', "Ouverture de Goeste à Poperinge, avec la glace l'Heritage à la carte dès le premier jour")],
     ice_card="Restaurant, salon de thé, atelier de glace et épicerie régionale", ice_drive='± 15 min en voiture depuis le B&amp;B',
+    ice_alt1="Dégustation de glace à l'atelier, veste au logo l'Heritage", ice_alt2='La façade de Goeste sur la Grand-Place de Poperinge',
     ice_btn='Découvrir Goeste', ice_more='Notre glace (en néerlandais)',
     goeste1="Envie de glace l'Heritage ou de produits régionaux ?",
     goeste2=f"Vous ne les trouverez pas à Reninge, mais chez <a href=\"{GOESTE}\">Goeste à Poperinge</a>, à un quart d'heure en voiture. <a href=\"#ijs\">Notre histoire</a>.",
@@ -230,6 +232,7 @@ T = {
     ice_p="It all started in 1996, when mum Monique made her first ice cream on the farm. Today Gerlinde and Camille still make it by hand, with our own recipes, fresh farm milk from Boer Geert in Reninge and real Bourbon vanilla, without artificial flavourings or preservatives.",
     ice_time=[('1996', 'The first farm ice cream, made on the farm'), ('2013', 'Monique and Bernard move to Reninge; the milk now comes from Boer Geert'), ('2020', "Goeste opens in Poperinge, with l'Heritage ice cream on the menu from day one")],
     ice_card="Restaurant, tearoom, ice-cream workshop and regional shop", ice_drive='± 15 min drive from the B&amp;B',
+    ice_alt1="Tasting ice cream in the workshop, wearing an l'Heritage jacket", ice_alt2='The front of Goeste on the Grote Markt in Poperinge',
     ice_btn='Discover Goeste', ice_more='About our ice cream (in Dutch)',
     goeste1="Fancy l'Heritage ice cream or local produce?",
     goeste2=f"You will not find them in Reninge, but at <a href=\"{GOESTE}\">Goeste in Poperinge</a>, a fifteen-minute drive away. <a href=\"#ijs\">Read our story</a>.",
@@ -437,6 +440,7 @@ def page(lang):
         <h2>{t['ice_h']}</h2>
         <p class="lead">{t['ice_lead']}</p>
         <div class="goeste-card">
+          <img src="{img('goeste-gevel.jpg')}" alt="{t['ice_alt2']}" width="1000" height="666" loading="lazy">
           <strong>Goeste</strong>
           <span>{t['ice_card']}</span>
           <span>Grote Markt 28, 8970 Poperinge · {t['ice_drive']}</span>
@@ -447,6 +451,7 @@ def page(lang):
         </div>
       </div>
       <div class="stack">
+        <figure class="photo"><img src="{img('ijs-atelier.jpg')}" alt="{t['ice_alt1']}" width="900" height="900" loading="lazy"></figure>
         <div class="prose">
           <p>{t['ice_p']}</p>
         </div>
