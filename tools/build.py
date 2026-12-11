@@ -83,6 +83,7 @@ T = {
     book_btn='Boek rechtstreeks', call='Bel ons', route='Route',
     contact=['Adres', 'Telefoon', 'E-mail', 'Ontbijt', 'Tearoom'], teatime='zomer wo–za, winter vr–za, 14:00 – 18:00',
     foot='B&amp;B en tearoom · Dorpplaats 15, 8647 Reninge',
+    gbar="Op zoek naar <strong>Goeste</strong>, onze smaakboetiek, tearoom en l'Heritage-ijs? Die vind je in <strong>Poperinge</strong>, niet in Reninge.", gbar_btn='Naar Goeste Poperinge',
     ice_eyebrow="l'Heritage-ijs", ice_h="Het ijs van l'Heritage proef je in Poperinge",
     ice_lead="Op zoek naar het ijs van l'Heritage? Dat maken we niet in Reninge, maar in het open atelier achter Goeste, ons ijs- en eethuis op de Grote Markt van Poperinge.",
     ice_p="Het begon in 1996, toen mama Monique op de boerderij haar eerste ijs maakte. Vandaag draaien Gerlinde en Camille het nog altijd met de hand, met eigen recepten, verse hoevemelk van Boer Geert uit Reninge en echte Bourbon-vanille, zonder kunstmatige smaak- of bewaarstoffen.",
@@ -155,6 +156,7 @@ T = {
     book_btn='Réserver en direct', call='Nous appeler', route='Itinéraire',
     contact=['Adresse', 'Téléphone', 'E-mail', 'Petit-déjeuner', 'Salon de thé'], teatime='été mer.–sam., hiver ven.–sam., 14h00 – 18h00',
     foot="Chambres d'hôtes et salon de thé · Dorpplaats 15, 8647 Reninge",
+    gbar="Vous cherchez <strong>Goeste</strong>, notre épicerie fine, salon de thé et glacier l'Heritage ? C'est à <strong>Poperinge</strong>, pas à Reninge.", gbar_btn='Vers Goeste Poperinge',
     ice_eyebrow="Glace l'Heritage", ice_h="La glace l'Heritage se déguste à Poperinge",
     ice_lead="Vous cherchez la glace l'Heritage ? Elle n'est pas fabriquée à Reninge, mais dans l'atelier ouvert derrière Goeste, notre glacier-restaurant sur la Grand-Place de Poperinge.",
     ice_p="Tout a commencé en 1996, quand maman Monique a fait sa première glace à la ferme. Aujourd'hui, Gerlinde et Camille la préparent toujours à la main, avec nos propres recettes, du lait de ferme frais de Boer Geert à Reninge et de la vraie vanille Bourbon, sans arômes ni conservateurs artificiels.",
@@ -227,6 +229,7 @@ T = {
     book_btn='Book direct', call='Call us', route='Directions',
     contact=['Address', 'Phone', 'Email', 'Breakfast', 'Tearoom'], teatime='summer Wed–Sat, winter Fri–Sat, 14:00 – 18:00',
     foot='B&amp;B and tearoom · Dorpplaats 15, 8647 Reninge, Belgium',
+    gbar="Looking for <strong>Goeste</strong>, our regional shop, tearoom and l'Heritage ice cream? It is in <strong>Poperinge</strong>, not in Reninge.", gbar_btn='Go to Goeste Poperinge',
     ice_eyebrow="l'Heritage ice cream", ice_h="Taste l'Heritage ice cream in Poperinge",
     ice_lead="Looking for l'Heritage ice cream? We don't make it in Reninge, but in the open workshop behind Goeste, our ice-cream parlour and restaurant on the Grote Markt in Poperinge.",
     ice_p="It all started in 1996, when mum Monique made her first ice cream on the farm. Today Gerlinde and Camille still make it by hand, with our own recipes, fresh farm milk from Boer Geert in Reninge and real Bourbon vanilla, without artificial flavourings or preservatives.",
@@ -313,6 +316,7 @@ def page(lang):
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
+<aside class="goeste-bar" aria-label="Goeste Poperinge"><div class="wrap"><p>{t['gbar']}</p><a href="{GOESTE}" {ext}>{t['gbar_btn']} →</a></div></aside>
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#top"><img src="{img('logo.png')}" srcset="{img('logo.png')} 1x, {img('logo@2x.png')} 2x" alt="l'Heritage, smaakt naar meer" width="86" height="78"></a>

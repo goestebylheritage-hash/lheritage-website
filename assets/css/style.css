@@ -183,3 +183,9 @@ footer small{display:block;margin-top:6px}
 .goeste-card .btn{background:#fff;color:var(--goeste);border-color:#fff}
 .goeste-card .btn:hover{background:#eef1e9;color:var(--goeste)}
 .goeste-card .more{color:#fff}
+/* Doorverwijsbalk naar Goeste Poperinge */
+.goeste-bar{background:#375545;color:#fff;font-size:.92rem}
+.goeste-bar .wrap{display:flex;align-items:center;justify-content:center;gap:8px 18px;flex-wrap:wrap;padding-block:10px;text-align:center}
+.goeste-bar p{margin:0}
+.goeste-bar a{color:#fff;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:600px){.goeste-bar{font-size:.85rem}.goeste-bar .wrap{padding-block:8px;gap:4px 12px}}
