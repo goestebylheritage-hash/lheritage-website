@@ -84,11 +84,11 @@ T = {
     contact=['Adres', 'Telefoon', 'E-mail', 'Ontbijt', 'Tearoom'], teatime='zomer wo–za, winter vr–za, 14:00 – 18:00',
     foot='B&amp;B en tearoom · Dorpplaats 15, 8647 Reninge',
     gbar="Op zoek naar <strong>Goeste</strong>, onze smaakboetiek, tearoom en l'Heritage-ijs? Die vind je in <strong>Poperinge</strong>, niet in Reninge.", gbar_btn='Naar Goeste Poperinge',
-    ice_eyebrow="l'Heritage-ijs", ice_h="Het ijs van l'Heritage proef je in Poperinge",
-    ice_lead="Op zoek naar het ijs van l'Heritage? Dat maken we niet in Reninge, maar in het open atelier achter Goeste, ons ijs- en eethuis op de Grote Markt van Poperinge.",
+    ice_eyebrow="Goeste &amp; l'Heritage-ijs", ice_h="Geboren in Reninge, gemaakt in Poperinge",
+    ice_lead="Ons ijsmerk heet l'Heritage, net als deze B&amp;B: hier in Reninge liggen zijn roots. Vandaag maken we al het ijs in Poperinge, waar de familie restaurant Goeste en Smaakboetiek Goeste uitbaat. Wie l'Heritage-ijs wil proeven of streekproducten zoekt, moet dus in Poperinge zijn, niet in Reninge.",
     ice_p="Het begon in 1996, toen mama Monique op de boerderij haar eerste ijs maakte. Vandaag draaien Gerlinde en Camille het nog altijd met de hand, met eigen recepten, verse hoevemelk van Boer Geert uit Reninge en echte Bourbon-vanille, zonder kunstmatige smaak- of bewaarstoffen.",
     ice_time=[('1996', 'Het eerste hoeve-ijs, op de boerderij'), ('2013', 'Monique en Bernard verhuizen naar Reninge; de melk komt voortaan van Boer Geert'), ('2020', "Goeste opent in Poperinge, met het ijs van l'Heritage vanaf dag één op de kaart")],
-    ice_card="Restaurant, tearoom, ijsatelier en streekwinkel", ice_drive='± 15 min rijden vanaf de B&amp;B',
+    ice_card="Restaurant Goeste · Grote Markt 28<br>Smaakboetiek Goeste · Grote Markt 19", ice_drive='± 15 min rijden vanaf de B&amp;B',
     ice_alt1="IJs proeven in het atelier, in een vest met het logo van l'Heritage", ice_alt2='De gevel van Goeste op de Grote Markt in Poperinge',
     ice_btn='Ontdek Goeste', ice_more='Meer over ons ijs',
     goeste1="Zin in l'Heritage-ijs of streekproducten?",
@@ -157,11 +157,11 @@ T = {
     contact=['Adresse', 'Téléphone', 'E-mail', 'Petit-déjeuner', 'Salon de thé'], teatime='été mer.–sam., hiver ven.–sam., 14h00 – 18h00',
     foot="Chambres d'hôtes et salon de thé · Dorpplaats 15, 8647 Reninge",
     gbar="Vous cherchez <strong>Goeste</strong>, notre épicerie fine, salon de thé et glacier l'Heritage ? C'est à <strong>Poperinge</strong>, pas à Reninge.", gbar_btn='Vers Goeste Poperinge',
-    ice_eyebrow="Glace l'Heritage", ice_h="La glace l'Heritage se déguste à Poperinge",
-    ice_lead="Vous cherchez la glace l'Heritage ? Elle n'est pas fabriquée à Reninge, mais dans l'atelier ouvert derrière Goeste, notre glacier-restaurant sur la Grand-Place de Poperinge.",
+    ice_eyebrow="Goeste &amp; glace l'Heritage", ice_h="Née à Reninge, fabriquée à Poperinge",
+    ice_lead="Notre marque de glace s'appelle l'Heritage, comme ces chambres d'hôtes : c'est ici, à Reninge, qu'elle a ses racines. Aujourd'hui, toute la glace est fabriquée à Poperinge, où la famille tient le restaurant Goeste et la Smaakboetiek Goeste (épicerie fine). Pour goûter la glace l'Heritage ou trouver des produits régionaux, rendez-vous donc à Poperinge, pas à Reninge.",
     ice_p="Tout a commencé en 1996, quand maman Monique a fait sa première glace à la ferme. Aujourd'hui, Gerlinde et Camille la préparent toujours à la main, avec nos propres recettes, du lait de ferme frais de Boer Geert à Reninge et de la vraie vanille Bourbon, sans arômes ni conservateurs artificiels.",
     ice_time=[('1996', 'La première glace fermière, à la ferme'), ('2013', 'Monique et Bernard s\'installent à Reninge ; le lait vient désormais de Boer Geert'), ('2020', "Ouverture de Goeste à Poperinge, avec la glace l'Heritage à la carte dès le premier jour")],
-    ice_card="Restaurant, salon de thé, atelier de glace et épicerie régionale", ice_drive='± 15 min en voiture depuis le B&amp;B',
+    ice_card="Restaurant Goeste · Grote Markt 28<br>Smaakboetiek Goeste (épicerie fine) · Grote Markt 19", ice_drive='± 15 min en voiture depuis le B&amp;B',
     ice_alt1="Dégustation de glace à l'atelier, veste au logo l'Heritage", ice_alt2='La façade de Goeste sur la Grand-Place de Poperinge',
     ice_btn='Découvrir Goeste', ice_more='Notre glace (en néerlandais)',
     goeste1="Envie de glace l'Heritage ou de produits régionaux ?",
@@ -230,11 +230,11 @@ T = {
     contact=['Address', 'Phone', 'Email', 'Breakfast', 'Tearoom'], teatime='summer Wed–Sat, winter Fri–Sat, 14:00 – 18:00',
     foot='B&amp;B and tearoom · Dorpplaats 15, 8647 Reninge, Belgium',
     gbar="Looking for <strong>Goeste</strong>, our regional shop, tearoom and l'Heritage ice cream? It is in <strong>Poperinge</strong>, not in Reninge.", gbar_btn='Go to Goeste Poperinge',
-    ice_eyebrow="l'Heritage ice cream", ice_h="Taste l'Heritage ice cream in Poperinge",
-    ice_lead="Looking for l'Heritage ice cream? We don't make it in Reninge, but in the open workshop behind Goeste, our ice-cream parlour and restaurant on the Grote Markt in Poperinge.",
+    ice_eyebrow="Goeste &amp; l'Heritage ice cream", ice_h="Born in Reninge, made in Poperinge",
+    ice_lead="Our ice-cream brand is called l'Heritage, just like this B&amp;B: its roots are here in Reninge. Today all our ice cream is made in Poperinge, where the family runs Goeste restaurant and the Smaakboetiek Goeste regional shop. To taste l'Heritage ice cream or buy local produce, head to Poperinge, not Reninge.",
     ice_p="It all started in 1996, when mum Monique made her first ice cream on the farm. Today Gerlinde and Camille still make it by hand, with our own recipes, fresh farm milk from Boer Geert in Reninge and real Bourbon vanilla, without artificial flavourings or preservatives.",
     ice_time=[('1996', 'The first farm ice cream, made on the farm'), ('2013', 'Monique and Bernard move to Reninge; the milk now comes from Boer Geert'), ('2020', "Goeste opens in Poperinge, with l'Heritage ice cream on the menu from day one")],
-    ice_card="Restaurant, tearoom, ice-cream workshop and regional shop", ice_drive='± 15 min drive from the B&amp;B',
+    ice_card="Goeste restaurant · Grote Markt 28<br>Smaakboetiek Goeste (regional shop) · Grote Markt 19", ice_drive='± 15 min drive from the B&amp;B',
     ice_alt1="Tasting ice cream in the workshop, wearing an l'Heritage jacket", ice_alt2='The front of Goeste on the Grote Markt in Poperinge',
     ice_btn='Discover Goeste', ice_more='About our ice cream (in Dutch)',
     goeste1="Fancy l'Heritage ice cream or local produce?",
@@ -455,7 +455,7 @@ def page(lang):
           <img src="{img('goeste-gevel.jpg')}" alt="{t['ice_alt2']}" width="1000" height="666" loading="lazy">
           <strong>Goeste</strong>
           <span>{t['ice_card']}</span>
-          <span>Grote Markt 28, 8970 Poperinge · {t['ice_drive']}</span>
+          <span>8970 Poperinge · {t['ice_drive']}</span>
           <div class="actions">
             <a class="btn" href="{GOESTE}" {ext}>{t['ice_btn']}</a>
             <a class="more" href="{GOESTE_IJS}" {ext}>{t['ice_more']} →</a>
