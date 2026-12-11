@@ -82,7 +82,7 @@ T = {
     book_lead='Bekijk de vrije data en boek meteen online, rechtstreeks bij ons. Liever eerst iets vragen? Bel of mail ons gerust.',
     book_btn='Boek rechtstreeks', call='Bel ons', route='Route',
     contact=['Adres', 'Telefoon', 'E-mail', 'Ontbijt', 'Tearoom'], teatime='zomer wo–za, winter vr–za, 14:00 – 18:00',
-    foot='B&amp;B en tearoom · Dorpplaats 15, 8647 Reninge',
+    foot='B&amp;B en tearoom · Dorpplaats 15, 8647 Reninge', legal='Uitbater: Bernard Mostaert · Dorpplaats 15, BE-8647 Lo-Reninge · Ondernemingsnummer BE 0674.064.282', privacy='Privacy', privacy_anchor='nl',
     gbar="Op zoek naar <strong>Goeste</strong>, het restaurant en de smaakboetiek van Bart en Gerlinde, of naar l'Heritage-ijs? Die vind je in <strong>Poperinge</strong>, niet in Reninge.", gbar_btn='Naar Goeste Poperinge',
     prak_h='Praktisch', prak=[('Parkeren', 'Gratis op straat, vlak voor de deur.'), ('Fietsen', 'Fietsenstalling, op vraag afgesloten. E-bikes kun je opladen.'), ('Wifi', 'Gratis in het hele huis.'), ('Ontbijt', 'Elke ochtend van 8 tot 10 uur, inbegrepen.'), ('Trappen', 'De kamers liggen op de eerste en tweede verdieping. Er is geen lift.')],
     ice_eyebrow="Goeste &amp; l'Heritage-ijs", ice_h="Geboren in Reninge, gemaakt in Poperinge",
@@ -156,7 +156,7 @@ T = {
     book_lead='Consultez les dates libres et réservez directement chez nous. Une question ? Appelez-nous ou envoyez-nous un e-mail.',
     book_btn='Réserver en direct', call='Nous appeler', route='Itinéraire',
     contact=['Adresse', 'Téléphone', 'E-mail', 'Petit-déjeuner', 'Salon de thé'], teatime='été mer.–sam., hiver ven.–sam., 14h00 – 18h00',
-    foot="Chambres d'hôtes et salon de thé · Dorpplaats 15, 8647 Reninge",
+    foot="Chambres d'hôtes et salon de thé · Dorpplaats 15, 8647 Reninge", legal='Exploitant : Bernard Mostaert · Dorpplaats 15, BE-8647 Lo-Reninge · Numéro d’entreprise BE 0674.064.282', privacy='Vie privée', privacy_anchor='fr',
     gbar="Vous cherchez <strong>Goeste</strong>, le restaurant et l'épicerie fine de Bart et Gerlinde, ou la glace l'Heritage ? C'est à <strong>Poperinge</strong>, pas à Reninge.", gbar_btn='Vers Goeste Poperinge',
     prak_h='Infos pratiques', prak=[('Parking', 'Gratuit dans la rue, juste devant la porte.'), ('Vélos', 'Abri à vélos, fermé sur demande. Recharge possible pour vélos électriques.'), ('Wi-Fi', 'Gratuit dans toute la maison.'), ('Petit-déjeuner', 'Chaque matin de 8 h à 10 h, compris.'), ('Escaliers', "Les chambres sont au premier et au deuxième étage. Il n'y a pas d'ascenseur.")],
     ice_eyebrow="Goeste &amp; glace l'Heritage", ice_h="Née à Reninge, fabriquée à Poperinge",
@@ -230,7 +230,7 @@ T = {
     book_lead='See which dates are free and book online, directly with us. Questions first? Call or email us.',
     book_btn='Book direct', call='Call us', route='Directions',
     contact=['Address', 'Phone', 'Email', 'Breakfast', 'Tearoom'], teatime='summer Wed–Sat, winter Fri–Sat, 14:00 – 18:00',
-    foot='B&amp;B and tearoom · Dorpplaats 15, 8647 Reninge, Belgium',
+    foot='B&amp;B and tearoom · Dorpplaats 15, 8647 Reninge, Belgium', legal='Operated by Bernard Mostaert · Dorpplaats 15, BE-8647 Lo-Reninge, Belgium · Company number BE 0674.064.282', privacy='Privacy', privacy_anchor='en',
     gbar="Looking for <strong>Goeste</strong>, Bart and Gerlinde's restaurant and regional shop, or for l'Heritage ice cream? It is in <strong>Poperinge</strong>, not in Reninge.", gbar_btn='Go to Goeste Poperinge',
     prak_h='Good to know', prak=[('Parking', 'Free on the street, right in front of the door.'), ('Bikes', 'Bike shed, lockable on request. E-bikes can be charged.'), ('Wi-Fi', 'Free throughout the house.'), ('Breakfast', 'Every morning from 8 to 10, included.'), ('Stairs', 'The rooms are on the first and second floor. There is no lift.')],
     ice_eyebrow="Goeste &amp; l'Heritage ice cream", ice_h="Born in Reninge, made in Poperinge",
@@ -313,9 +313,8 @@ def page(lang):
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/png" sizes="32x32" href="{img('favicon-32.png')}">
   <link rel="apple-touch-icon" href="{img('apple-touch-icon.png')}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;600;700&display=swap">
+  <link rel="preload" href="{pre}assets/fonts/Mulish-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{pre}assets/css/fonts.css">
   <link rel="stylesheet" href="{pre}assets/css/style.css">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
@@ -517,6 +516,7 @@ def page(lang):
       <span>{t['goeste1']}</span>
       <span>{t['goeste2']}</span>
     </div>
+    <p class="legal">{t['legal']} · <a href="mailto:info@lheritage.be">info@lheritage.be</a> · <a href="/privacy/#{t['privacy_anchor']}">{t['privacy']}</a></p>
   </div>
 </footer>
 <script src="{pre}assets/js/slideshow.js" defer></script>
@@ -530,6 +530,55 @@ _today = datetime.date.today().isoformat()
 _alt = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{T[l]["htmllang"][:2]}" href="{SITE}{T[l]["path"]}"/>' for l in T)
 _urls = ''.join(f'  <url>\n    <loc>{SITE}{T[l]["path"]}</loc>\n    <lastmod>{_today}</lastmod>{_alt}\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>\n  </url>\n' for l in T)
 open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + _urls + '</urlset>\n')
+
+PRIV = [
+('nl', 'Privacyverklaring', [
+ ('Wie zijn wij?', "Deze website is van B&amp;B en tearoom l'Heritage, uitgebaat door Bernard Mostaert, Dorpplaats 15, BE-8647 Lo-Reninge, ondernemingsnummer BE 0674.064.282. Vragen over je gegevens stuur je naar <a href=\"mailto:info@lheritage.be\">info@lheritage.be</a>."),
+ ('Geen cookies, geen tracking', "Deze website plaatst geen cookies, gebruikt geen bezoekersstatistieken of advertentienetwerken en heeft geen formulieren. De lettertypes worden van onze eigen website geladen, niet van Google."),
+ ('Hosting', "De website draait bij Cloudflare. Zoals elke webserver verwerkt Cloudflare technische gegevens zoals je IP-adres, alleen om de site te leveren en te beveiligen."),
+ ('Reserveren en contact', "Online reserveren gebeurt via het reserveringssysteem van Cubilis, dat zijn eigen privacybeleid heeft. Mail of bel je ons, of reserveer je, dan gebruiken we je naam, contactgegevens en verblijfsgegevens alleen om je reservatie of vraag af te handelen. We bewaren ze niet langer dan nodig is daarvoor en voor onze wettelijke verplichtingen, zoals de boekhouding en het verplichte gastenregister. We verkopen of delen ze nooit voor marketing."),
+ ('Jouw rechten', "Je mag altijd vragen welke gegevens we van je hebben, ze laten verbeteren of laten wissen, voor zover we ze niet wettelijk moeten bewaren. Mail daarvoor naar <a href=\"mailto:info@lheritage.be\">info@lheritage.be</a>. Ben je niet tevreden, dan kun je klacht indienen bij de <a href=\"https://www.gegevensbeschermingsautoriteit.be\">Gegevensbeschermingsautoriteit</a>."),
+]),
+('fr', 'Déclaration de confidentialité', [
+ ('Qui sommes-nous ?', "Ce site est celui des chambres d'hôtes et du salon de thé l'Heritage, exploités par Bernard Mostaert, Dorpplaats 15, BE-8647 Lo-Reninge, numéro d’entreprise BE 0674.064.282. Pour toute question sur vos données : <a href=\"mailto:info@lheritage.be\">info@lheritage.be</a>."),
+ ('Pas de cookies, pas de suivi', "Ce site ne dépose aucun cookie, n'utilise ni statistiques de visite ni réseaux publicitaires et ne contient aucun formulaire. Les polices sont chargées depuis notre propre site, pas depuis Google."),
+ ('Hébergement', "Le site est hébergé par Cloudflare. Comme tout serveur web, Cloudflare traite des données techniques comme votre adresse IP, uniquement pour fournir et sécuriser le site."),
+ ('Réservation et contact', "La réservation en ligne passe par le système de Cubilis, qui a sa propre politique de confidentialité. Si vous nous écrivez, nous appelez ou réservez, nous utilisons vos nom, coordonnées et données de séjour uniquement pour traiter votre réservation ou votre question. Nous ne les conservons pas plus longtemps que nécessaire pour cela et pour nos obligations légales, comme la comptabilité et le registre obligatoire des voyageurs. Nous ne les vendons ni ne les partageons jamais à des fins de marketing."),
+ ('Vos droits', "Vous pouvez toujours demander quelles données nous avons, les faire corriger ou effacer, dans la mesure où la loi ne nous oblige pas à les conserver. Écrivez à <a href=\"mailto:info@lheritage.be\">info@lheritage.be</a>. En cas de désaccord, vous pouvez porter plainte auprès de l'<a href=\"https://www.autoriteprotectiondonnees.be\">Autorité de protection des données</a>."),
+]),
+('en', 'Privacy statement', [
+ ('Who we are', "This website belongs to B&amp;B and tearoom l'Heritage, run by Bernard Mostaert, Dorpplaats 15, BE-8647 Lo-Reninge, Belgium, company number BE 0674.064.282. Questions about your data: <a href=\"mailto:info@lheritage.be\">info@lheritage.be</a>."),
+ ('No cookies, no tracking', "This website sets no cookies, uses no visitor statistics or advertising networks and has no forms. Fonts are loaded from our own website, not from Google."),
+ ('Hosting', "The website runs on Cloudflare. Like any web server, Cloudflare processes technical data such as your IP address, only to deliver and secure the site."),
+ ('Bookings and contact', "Online booking goes through the Cubilis booking system, which has its own privacy policy. If you email, call or book with us, we use your name, contact details and stay details only to handle your booking or question. We keep them no longer than needed for that and for our legal obligations, such as accounting and the mandatory guest register. We never sell or share them for marketing."),
+ ('Your rights', "You can always ask which data we hold about you, and have it corrected or deleted, unless the law requires us to keep it. Email <a href=\"mailto:info@lheritage.be\">info@lheritage.be</a>. If you are not satisfied, you can complain to the Belgian <a href=\"https://www.dataprotectionauthority.be\">Data Protection Authority</a>."),
+]),
+]
+_sec = ''
+for code, h, items in PRIV:
+    body = ''.join(f'<h3>{a}</h3>\n      <p>{b}</p>\n      ' for a, b in items)
+    _sec += f'<section id="{code}" lang="{code}" class="privacy">\n    <div class="wrap prose">\n      <h2>{h}</h2>\n      {body}</div>\n  </section>\n  '
+os.makedirs(os.path.join(ROOT, 'privacy'), exist_ok=True)
+open(os.path.join(ROOT, 'privacy', 'index.html'), 'w').write(f"""<!doctype html>
+<html lang="nl-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · l'Heritage Reninge</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/"><img src="../assets/img/logo.png" alt="l'Heritage" width="86" height="78"></a>
+  <nav class="lang" aria-label="Taal / Langue / Language"><a href="#nl">NL</a><a href="#fr">FR</a><a href="#en">EN</a></nav></div></header>
+<main>
+  {_sec}</main>
+<footer><div class="wrap"><p class="legal">Bernard Mostaert · Dorpplaats 15, BE-8647 Lo-Reninge · BE 0674.064.282 · <a href="/">www.lheritage.be</a></p></div></footer>
+</body>
+</html>
+""")
 
 for lang, t in T.items():
     out = os.path.join(ROOT, t['path'].strip('/'), 'index.html')

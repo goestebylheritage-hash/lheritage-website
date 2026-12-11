@@ -194,3 +194,9 @@ footer small{display:block;margin-top:6px}
 .practical dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 28px;margin:0}
 .practical dt{font-weight:700;color:var(--ink)}
 .practical dd{margin:2px 0 0;color:var(--muted)}
+footer .legal{flex-basis:100%;margin:8px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:.82rem}
+footer .legal a{color:inherit}
+.privacy{padding-block:48px}
+.privacy + .privacy{border-top:1px solid var(--line)}
+.privacy h3{margin:24px 0 6px;font-size:1.25rem}
+.privacy .prose{max-width:720px}
