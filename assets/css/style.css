@@ -189,3 +189,8 @@ footer small{display:block;margin-top:6px}
 .goeste-bar p{margin:0}
 .goeste-bar a{color:#fff;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:600px){.goeste-bar{font-size:.85rem}.goeste-bar .wrap{padding-block:8px;gap:4px 12px}}
+.practical{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.practical h3{margin:0 0 18px}
+.practical dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 28px;margin:0}
+.practical dt{font-weight:700;color:var(--ink)}
+.practical dd{margin:2px 0 0;color:var(--muted)}

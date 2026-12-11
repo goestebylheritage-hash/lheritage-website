@@ -84,6 +84,7 @@ T = {
     contact=['Adres', 'Telefoon', 'E-mail', 'Ontbijt', 'Tearoom'], teatime='zomer wo–za, winter vr–za, 14:00 – 18:00',
     foot='B&amp;B en tearoom · Dorpplaats 15, 8647 Reninge',
     gbar="Op zoek naar <strong>Goeste</strong>, het restaurant en de smaakboetiek van Bart en Gerlinde, of naar l'Heritage-ijs? Die vind je in <strong>Poperinge</strong>, niet in Reninge.", gbar_btn='Naar Goeste Poperinge',
+    prak_h='Praktisch', prak=[('Parkeren', 'Gratis op straat, vlak voor de deur.'), ('Fietsen', 'Fietsenstalling, op vraag afgesloten. E-bikes kun je opladen.'), ('Wifi', 'Gratis in het hele huis.'), ('Ontbijt', 'Elke ochtend van 8 tot 10 uur, inbegrepen.'), ('Trappen', 'De kamers liggen op de eerste en tweede verdieping. Er is geen lift.')],
     ice_eyebrow="Goeste &amp; l'Heritage-ijs", ice_h="Geboren in Reninge, gemaakt in Poperinge",
     ice_lead="De B&amp;B en de tearoom hier in Reninge worden uitgebaat door Monique en Bernard. Hier liggen ook de roots van het ijsmerk l'Heritage. Vandaag wordt al het ijs gemaakt in Poperinge, bij hun zoon Bart en Gerlinde. Zij baten er restaurant Goeste en Smaakboetiek Goeste uit, waar alles draait rond lokale producten. Het l'Heritage-ijs is er één van, en dat maken ze er zelf. Wie het ijs wil proeven of streekproducten zoekt, moet dus in Poperinge zijn, niet in Reninge.",
     ice_p="Het begon in 1996, toen Monique op de boerderij haar eerste ijs maakte. Vandaag draaien Gerlinde en Camille het nog altijd met de hand, met eigen recepten, verse hoevemelk van Boer Geert uit Reninge en echte Bourbon-vanille, zonder kunstmatige smaak- of bewaarstoffen.",
@@ -157,6 +158,7 @@ T = {
     contact=['Adresse', 'Téléphone', 'E-mail', 'Petit-déjeuner', 'Salon de thé'], teatime='été mer.–sam., hiver ven.–sam., 14h00 – 18h00',
     foot="Chambres d'hôtes et salon de thé · Dorpplaats 15, 8647 Reninge",
     gbar="Vous cherchez <strong>Goeste</strong>, le restaurant et l'épicerie fine de Bart et Gerlinde, ou la glace l'Heritage ? C'est à <strong>Poperinge</strong>, pas à Reninge.", gbar_btn='Vers Goeste Poperinge',
+    prak_h='Infos pratiques', prak=[('Parking', 'Gratuit dans la rue, juste devant la porte.'), ('Vélos', 'Abri à vélos, fermé sur demande. Recharge possible pour vélos électriques.'), ('Wi-Fi', 'Gratuit dans toute la maison.'), ('Petit-déjeuner', 'Chaque matin de 8 h à 10 h, compris.'), ('Escaliers', "Les chambres sont au premier et au deuxième étage. Il n'y a pas d'ascenseur.")],
     ice_eyebrow="Goeste &amp; glace l'Heritage", ice_h="Née à Reninge, fabriquée à Poperinge",
     ice_lead="Les chambres d'hôtes et le salon de thé de Reninge sont tenus par Monique et Bernard. C'est aussi ici que la marque de glace l'Heritage a ses racines. Aujourd'hui, toute la glace est fabriquée à Poperinge, chez leur fils Bart et Gerlinde, qui y tiennent le restaurant Goeste et la Smaakboetiek Goeste (épicerie fine), entièrement tournés vers les produits locaux. La glace l'Heritage en fait partie, et ils la fabriquent eux-mêmes. Pour la goûter ou trouver des produits régionaux, rendez-vous donc à Poperinge, pas à Reninge.",
     ice_p="Tout a commencé en 1996, quand Monique a fait sa première glace à la ferme. Aujourd'hui, Gerlinde et Camille la préparent toujours à la main, avec nos propres recettes, du lait de ferme frais de Boer Geert à Reninge et de la vraie vanille Bourbon, sans arômes ni conservateurs artificiels.",
@@ -230,6 +232,7 @@ T = {
     contact=['Address', 'Phone', 'Email', 'Breakfast', 'Tearoom'], teatime='summer Wed–Sat, winter Fri–Sat, 14:00 – 18:00',
     foot='B&amp;B and tearoom · Dorpplaats 15, 8647 Reninge, Belgium',
     gbar="Looking for <strong>Goeste</strong>, Bart and Gerlinde's restaurant and regional shop, or for l'Heritage ice cream? It is in <strong>Poperinge</strong>, not in Reninge.", gbar_btn='Go to Goeste Poperinge',
+    prak_h='Good to know', prak=[('Parking', 'Free on the street, right in front of the door.'), ('Bikes', 'Bike shed, lockable on request. E-bikes can be charged.'), ('Wi-Fi', 'Free throughout the house.'), ('Breakfast', 'Every morning from 8 to 10, included.'), ('Stairs', 'The rooms are on the first and second floor. There is no lift.')],
     ice_eyebrow="Goeste &amp; l'Heritage ice cream", ice_h="Born in Reninge, made in Poperinge",
     ice_lead="The B&amp;B and tearoom here in Reninge are run by Monique and Bernard. This is also where the l'Heritage ice-cream brand has its roots. Today all the ice cream is made in Poperinge by their son Bart and Gerlinde, who run Goeste restaurant and the Smaakboetiek Goeste regional shop there, both built around local produce. l'Heritage ice cream is one of those products, and they make it themselves. To taste it or buy local produce, head to Poperinge, not Reninge.",
     ice_p="It all started in 1996, when Monique made her first ice cream on the farm. Today Gerlinde and Camille still make it by hand, with our own recipes, fresh farm milk from Boer Geert in Reninge and real Bourbon vanilla, without artificial flavourings or preservatives.",
@@ -267,7 +270,7 @@ def page(lang):
         "description": t['desc'],
         "hasMap": MAPS,
         "availableLanguage": ["nl", "fr", "en"],
-        "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": n, "value": True} for n in ("Breakfast included", "Private bathroom", "Tearoom", "Terrace")],
+        "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": n, "value": True} for n in ("Breakfast included", "Private bathroom", "Free WiFi", "Free parking", "Bicycle storage", "E-bike charging", "Tearoom", "Terrace")],
         "potentialAction": {"@type": "ReserveAction", "target": CUBILIS},
     }
     nav = ''.join(f'<a href="#{i}">{n}</a>\n      ' for i, n in zip(IDS, t['nav']))
@@ -287,6 +290,7 @@ def page(lang):
         for i, (f, a) in enumerate(zip(SLIDES, t['slides'])))
     dots = ''.join(f'<button type="button" aria-label="{t["slidelabel"]} {i + 1}"{" aria-current=\"true\"" if i == 0 else ""}></button>' for i in range(len(SLIDES)))
     ct = t['contact']
+    prak = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>\n          ' for a, b in t['prak'])
     icetime = ''.join(f'<li><span class="year">{y}</span><span>{x}</span></li>\n            ' for y, x in t['ice_time'])
     return f'''<!doctype html>
 <html lang="{t['htmllang']}">
@@ -381,6 +385,11 @@ def page(lang):
         <div><span class="eyebrow">{t['p2']}</span><span class="amount">€110</span><small>{t['pernight']}</small><span class="one-night">{t['onenight']}: <strong>€120</strong></span></div>
       </div>
       <p class="price-extra">{t['pricenote2']}</p>
+      <div class="practical">
+        <h3>{t['prak_h']}</h3>
+        <dl>
+          {prak}</dl>
+      </div>
     </div>
   </section>
 
